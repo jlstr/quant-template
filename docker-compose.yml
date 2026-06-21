@@ -1,0 +1,15 @@
+services:
+
+  quant:
+
+    build:
+      context: .
+
+    container_name: quant-template
+
+    volumes:
+      - .:/workspace
+
+    working_dir: /workspace
+
+    tty: true
