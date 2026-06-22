@@ -5,8 +5,6 @@ services:
     build:
       context: .
 
-    container_name: quant-template
-
     volumes:
       - .:/workspace
 
